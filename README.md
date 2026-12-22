@@ -80,6 +80,7 @@ Resources to be added.
 - 📋 [open-data-monitor-muenchen](https://github.com/tifa365/open-data-monitor-muenchen) - Independent audit of the 96 datasets the city administration identified in 2022, rating their open availability as of October 2026 (59 open, 16 partial, 13 public with unclear licence, 8 not found) and publishing the results as CC0 CSV with source links.
 - 🏊 [baederauslastung-api-muenchen](https://github.com/tifa365/baederauslastung-api-muenchen) - Unofficial, live-verified OpenAPI 3.1 specification of the keyless JSON endpoint behind the SWM pool occupancy page, documenting all 28 known area IDs, the cache-snapshot quirk without a query string, and CORS and error behaviour.
 - 🏗️ [vergabe.muenchen-api](https://github.com/tifa365/vergabe.muenchen-api) - Unofficial, live-verified OpenAPI specification of the search behind the city's procurement platform, with parsing notes for the HTML responses.
+- 📚 [muenchner-stadtbibliothek-veranstaltungen-api](https://github.com/tifa365/muenchner-stadtbibliothek-veranstaltungen-api) - Unofficial, live-verified OpenAPI 3.1 specification of the keyless endpoints behind the Münchner Stadtbibliothek event calendar, which return HTML rather than JSON.
 
 ------------------------------
 
